@@ -2,14 +2,31 @@
   "schema": 2,
   "id": "civic-list-filter",
   "name": "Civic list filter",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Keeps the civics list of the empire-creation screen in shape: the selected-civics list is capped (default 5 rows) and the available list no longer shrinks into a black band at the bottom. Also filters out civics you already picked.",
   "dll": "civic_list_filter.dll",
-  "game": { "exe_timestamps": ["0x6B07CC2B", "0x6AF6BDEC"] },
-  "load": { "wait": "window", "delay_ms": 1500 },
+  "game": {
+    "exe_timestamps": [
+      "0x6B12A621",
+      "0x6B07CC2B",
+      "0x6AF6BDEC"
+    ]
+  },
+  "load": {
+    "wait": "window",
+    "delay_ms": 1500
+  },
   "config": [
-    { "file": "civic_list_filter.ini", "default": "defaults/civic_list_filter.ini", "title": "Civic list filter", "substitute": true }
+    {
+      "file": "civic_list_filter.ini",
+      "default": "defaults/civic_list_filter.ini",
+      "title": "Civic list filter",
+      "substitute": true
+    }
   ],
-  "update": { "github": "Index-Hua/civic-list-filter", "asset": "civic-list-filter-*.zip" },
+  "update": {
+    "github": "Index-Hua/civic-list-filter",
+    "asset": "civic-list-filter-*.zip"
+  },
   "homepage": "https://github.com/Index-Hua/civic-list-filter"
 }
